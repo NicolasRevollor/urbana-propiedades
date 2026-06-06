@@ -1,0 +1,33 @@
+/* ============================================
+   variables.css — Variables de diseño global
+   Cambia aquí los colores y fonts del sitio
+   ============================================ */
+
+:root {
+  /* --- Colores principales --- */
+  --color-black:      #0a0a0a;
+  --color-white:      #f9f8f6;
+
+  /* --- Grises --- */
+  --color-gray-100:   #f0ede8;
+  --color-gray-200:   #d6d2cb;
+  --color-gray-400:   #9a9590;
+  --color-gray-600:   #5a5550;
+
+  /* --- Acento dorado --- */
+  --color-gold:       #b89b6e;
+  --color-gold-light: #d4b98a;
+
+  /* --- Tipografía --- */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans:  'DM Sans', system-ui, sans-serif;
+
+  /* --- Espaciado de secciones --- */
+  --section-padding: 6rem 4rem;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 3.5rem 1.5rem;
+  }
+}

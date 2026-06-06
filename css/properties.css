@@ -1,0 +1,138 @@
+/* ============================================
+   properties.css — Sección de propiedades
+   ============================================ */
+
+.properties-section {
+  padding: var(--section-padding);
+  background: var(--color-white);
+}
+
+.properties-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 4rem;
+}
+
+/* --- Grid de tarjetas --- */
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* --- Tarjeta individual --- */
+.prop-card {
+  border: 1px solid var(--color-gray-200);
+  background: var(--color-white);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+.prop-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Imagen / ilustración */
+.prop-card-img {
+  height: 14rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.prop-card-img svg {
+  opacity: 0.12;
+  width: 80%;
+  height: 80%;
+}
+
+/* Colores de fondo por tipo */
+.img-depto   { background: linear-gradient(160deg, #1c1c1c, #2e2e2e); }
+.img-casa    { background: linear-gradient(160deg, #1a1f1a, #2a3228); }
+.img-parking { background: linear-gradient(160deg, #1c1a18, #2e2a24); }
+
+/* Badges superpuestos */
+.prop-type-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.8rem;
+  background: rgba(249, 248, 246, 0.95);
+  color: var(--color-black);
+}
+.prop-price-badge {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+/* Cuerpo de la tarjeta */
+.prop-card-body {
+  padding: 1.5rem;
+}
+.prop-name {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.02em;
+}
+.prop-location {
+  font-size: 0.78rem;
+  color: var(--color-gray-400);
+  letter-spacing: 0.06em;
+  margin-bottom: 1rem;
+}
+
+/* Características (m², dorm, baños) */
+.prop-features {
+  display: flex;
+  gap: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-gray-100);
+}
+.prop-feat {
+  font-size: 0.75rem;
+  color: var(--color-gray-600);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.prop-feat-num {
+  font-weight: 500;
+  color: var(--color-black);
+  font-size: 0.85rem;
+}
+
+/* --- Mobile --- */
+@media (max-width: 768px) {
+  .properties-section {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .properties-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .properties-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .prop-card-img {
+    height: 11rem;
+  }
+}

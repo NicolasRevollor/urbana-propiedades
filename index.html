@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urbana Propiedades</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/properties.css">
+  <link rel="stylesheet" href="css/rentals.css">
+  <link rel="stylesheet" href="css/building.css">
+  <link rel="stylesheet" href="css/parking.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <nav id="navbar">
+    <div class="nav-logo">URBANA<span>.</span></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#propiedades" onclick="closeMenu()">Propiedades</a></li>
+      <li><a href="#alquileres" onclick="closeMenu()">Alquileres</a></li>
+      <li><a href="#edificio" onclick="closeMenu()">Edificio</a></li>
+      <li><a href="#parqueo" onclick="closeMenu()">Parqueo</a></li>
+      <li><a href="#contacto" onclick="closeMenu()">Contacto</a></li>
+    </ul>
+    <a href="#contacto" class="nav-cta">Consultar</a>
+    <button class="nav-hamburger" id="nav-hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Santa Cruz de la Sierra, Bolivia</div>
+      <h1 class="hero-title">Vivir en el<br><em>centro</em> de<br>todo</h1>
+      <p class="hero-subtitle">
+        Departamentos, casas y parqueo en una ubicación privilegiada.
+        Diseño contemporáneo, acabados de calidad y todo lo que necesita a su disposición.
+      </p>
+      <div class="hero-actions">
+        <a href="#propiedades" class="btn-primary">Ver propiedades</a>
+        <a href="#contacto" class="btn-secondary">Agendar visita →</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-img-grid">
+        <div class="hero-img-block hero-block-top">
+          <svg class="building-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="80" y="40" width="240" height="250" fill="white"/>
+            <rect x="80" y="40" width="240" height="15" fill="white" opacity="0.5"/>
+            <line x1="80" x2="320" y1="90"  y2="90"  stroke="white" stroke-width="1"/>
+            <line x1="80" x2="320" y1="140" y2="140" stroke="white" stroke-width="1"/>
+            <line x1="80" x2="320" y1="190" y2="190" stroke="white" stroke-width="1"/>
+            <line x1="80" x2="320" y1="240" y2="240" stroke="white" stroke-width="1"/>
+            <line x1="140" x2="140" y1="55" y2="290" stroke="white" stroke-width="1"/>
+            <line x1="200" x2="200" y1="55" y2="290" stroke="white" stroke-width="1"/>
+            <line x1="260" x2="260" y1="55" y2="290" stroke="white" stroke-width="1"/>
+            <rect x="90"  y="95"  width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="150" y="95"  width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="210" y="95"  width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="270" y="95"  width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="90"  y="145" width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="150" y="145" width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="210" y="145" width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="270" y="145" width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="90"  y="195" width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="150" y="195" width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="210" y="195" width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="270" y="195" width="40" height="35" fill="white" opacity="0.3"/>
+            <rect x="165" y="245" width="70" height="45" fill="white" opacity="0.2"/>
+          </svg>
+          <div class="hero-img-label">Torre Urbana — 12 pisos</div>
+        </div>
+        <div class="hero-img-block hero-block-bottom">
+          <svg class="building-svg" viewBox="0 0 400 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="30"  y="60" width="140" height="130" fill="white"/>
+            <polygon points="30,60 100,20 170,60" fill="white" opacity="0.4"/>
+            <rect x="55"  y="100" width="35" height="90" fill="white" opacity="0.3"/>
+            <rect x="100" y="90"  width="60" height="40" fill="white" opacity="0.3"/>
+            <rect x="220" y="50"  width="150" height="140" fill="white"/>
+            <polygon points="220,50 295,15 370,50" fill="white" opacity="0.4"/>
+            <rect x="245" y="95"  width="35" height="95" fill="white" opacity="0.3"/>
+            <rect x="290" y="85"  width="60" height="40" fill="white" opacity="0.3"/>
+            <line x1="0" x2="400" y1="190" y2="190" stroke="white" stroke-width="2"/>
+          </svg>
+          <div class="hero-img-label">Casas independientes</div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">24</div>
+          <div class="stat-label">Departamentos</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">08</div>
+          <div class="stat-label">Casas</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">60</div>
+          <div class="stat-label">Espacios parqueo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROPIEDADES -->
+  <section id="propiedades" class="properties-section">
+    <div class="properties-header">
+      <div>
+        <div class="section-tag">Nuestras propiedades</div>
+        <h2 class="section-title">Espacios diseñados<br>para cada estilo de vida</h2>
+      </div>
+      <p class="section-desc">Contamos con opciones para solteros, parejas y familias, todas con acabados modernos y ubicación estratégica en Santa Cruz de la Sierra.</p>
+    </div>
+    <div class="properties-grid">
+
+      <!-- Departamento Estudio -->
+      <div class="prop-card">
+        <div class="prop-card-img img-depto">
+          <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="20" width="160" height="120" stroke="white" stroke-width="1.5" fill="none"/>
+            <line x1="20" x2="180" y1="80" y2="80" stroke="white" stroke-width="1"/>
+            <rect x="30"  y="30" width="60" height="40" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="110" y="30" width="60" height="40" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="70"  y="90" width="60" height="40" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+          </svg>
+          <div class="prop-type-badge">Departamento</div>
+          <div class="prop-price-badge">Bs 1.800/mes</div>
+        </div>
+        <div class="prop-card-body">
+          <div class="prop-name">Estudio Urbano</div>
+          <div class="prop-location">Torre Urbana, Piso 2–5</div>
+          <div class="prop-features">
+            <div class="prop-feat"><span class="prop-feat-num">1</span> dormitorio</div>
+            <div class="prop-feat"><span class="prop-feat-num">1</span> baño</div>
+            <div class="prop-feat"><span class="prop-feat-num">42</span> m²</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Departamento 2 dorm -->
+      <div class="prop-card">
+        <div class="prop-card-img img-depto">
+          <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="20" width="160" height="120" stroke="white" stroke-width="1.5" fill="none"/>
+            <line x1="100" x2="100" y1="20"  y2="140" stroke="white" stroke-width="1"/>
+            <line x1="20"  x2="100" y1="75"  y2="75"  stroke="white" stroke-width="0.75"/>
+            <rect x="30"  y="30" width="60" height="35" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="110" y="30" width="60" height="50" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="30"  y="85" width="60" height="45" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="110" y="95" width="60" height="35" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+          </svg>
+          <div class="prop-type-badge">Departamento</div>
+          <div class="prop-price-badge">Bs 2.800/mes</div>
+        </div>
+        <div class="prop-card-body">
+          <div class="prop-name">Departamento Confort</div>
+          <div class="prop-location">Torre Urbana, Piso 3–10</div>
+          <div class="prop-features">
+            <div class="prop-feat"><span class="prop-feat-num">2</span> dormitorios</div>
+            <div class="prop-feat"><span class="prop-feat-num">2</span> baños</div>
+            <div class="prop-feat"><span class="prop-feat-num">78</span> m²</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Penthouse -->
+      <div class="prop-card">
+        <div class="prop-card-img img-depto">
+          <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="20" width="160" height="120" stroke="white" stroke-width="1.5" fill="none"/>
+            <line x1="110" x2="110" y1="20"  y2="140" stroke="white" stroke-width="1"/>
+            <line x1="20"  x2="110" y1="70"  y2="70"  stroke="white" stroke-width="0.75"/>
+            <line x1="110" x2="180" y1="80"  y2="80"  stroke="white" stroke-width="0.75"/>
+            <rect x="28"  y="28" width="74" height="34" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.08"/>
+            <rect x="28"  y="78" width="74" height="54" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="118" y="28" width="54" height="44" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="118" y="88" width="54" height="44" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <polygon points="80,8 100,2 120,8" fill="white" fill-opacity="0.3"/>
+          </svg>
+          <div class="prop-type-badge">Penthouse</div>
+          <div class="prop-price-badge">Bs 5.500/mes</div>
+        </div>
+        <div class="prop-card-body">
+          <div class="prop-name">Penthouse Premium</div>
+          <div class="prop-location">Torre Urbana, Piso 11–12</div>
+          <div class="prop-features">
+            <div class="prop-feat"><span class="prop-feat-num">3</span> dormitorios</div>
+            <div class="prop-feat"><span class="prop-feat-num">3</span> baños</div>
+            <div class="prop-feat"><span class="prop-feat-num">145</span> m²</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Casa Jardín -->
+      <div class="prop-card">
+        <div class="prop-card-img img-casa">
+          <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="40" y="80" width="120" height="70" stroke="white" stroke-width="1.5" fill="none"/>
+            <polygon points="40,80 100,40 160,80" stroke="white" stroke-width="1.5" fill="none"/>
+            <rect x="65"  y="100" width="30" height="50" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="105" y="95"  width="45" height="30" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <line x1="20" x2="180" y1="150" y2="150" stroke="white" stroke-width="1.5"/>
+          </svg>
+          <div class="prop-type-badge">Casa</div>
+          <div class="prop-price-badge">Bs 3.200/mes</div>
+        </div>
+        <div class="prop-card-body">
+          <div class="prop-name">Casa Jardín</div>
+          <div class="prop-location">Conjunto Residencial Norte</div>
+          <div class="prop-features">
+            <div class="prop-feat"><span class="prop-feat-num">3</span> dormitorios</div>
+            <div class="prop-feat"><span class="prop-feat-num">2</span> baños</div>
+            <div class="prop-feat"><span class="prop-feat-num">110</span> m²</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Casa Premium -->
+      <div class="prop-card">
+        <div class="prop-card-img img-casa">
+          <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="75" width="160" height="75" stroke="white" stroke-width="1.5" fill="none"/>
+            <polygon points="20,75 100,30 180,75" stroke="white" stroke-width="1.5" fill="none"/>
+            <line x1="100" x2="100" y1="75" y2="150" stroke="white" stroke-width="1"/>
+            <rect x="30"  y="90"  width="60" height="60" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="110" y="90"  width="60" height="35" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.05"/>
+            <rect x="115" y="130" width="50" height="20" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.04"/>
+            <rect x="43"  y="125" width="35" height="25" stroke="white" stroke-width="0.75" fill="white" fill-opacity="0.08"/>
+          </svg>
+          <div class="prop-type-badge">Casa</div>
+          <div class="prop-price-badge">Bs 4.800/mes</div>
+        </div>
+        <div class="prop-card-body">
+          <div class="prop-name">Casa Premium</div>
+          <div class="prop-location">Conjunto Residencial Norte</div>
+          <div class="prop-features">
+            <div class="prop-feat"><span class="prop-feat-num">4</span> dormitorios</div>
+            <div class="prop-feat"><span class="prop-feat-num">3</span> baños</div>
+            <div class="prop-feat"><span class="prop-feat-num">180</span> m²</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Parqueo -->
+      <div class="prop-card">
+        <div class="prop-card-img img-parking">
+          <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="20" width="160" height="120" stroke="white" stroke-width="1" fill="none"/>
+            <line x1="20" x2="180" y1="55"  y2="55"  stroke="white" stroke-width="0.75"/>
+            <line x1="20" x2="180" y1="95"  y2="95"  stroke="white" stroke-width="0.75"/>
+            <line x1="80" x2="80"  y1="20"  y2="140" stroke="white" stroke-width="0.75"/>
+            <line x1="140" x2="140" y1="20" y2="140" stroke="white" stroke-width="0.75"/>
+            <text x="44"  y="45"  fill="white" fill-opacity="0.25" font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+            <text x="104" y="45"  fill="white" fill-opacity="0.25" font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+            <text x="164" y="45"  fill="white" fill-opacity="0.25" font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+            <text x="44"  y="82"  fill="white" fill-opacity="0.2"  font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+            <text x="104" y="82"  fill="white" fill-opacity="0.4"  font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+            <text x="164" y="82"  fill="white" fill-opacity="0.2"  font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+            <text x="44"  y="125" fill="white" fill-opacity="0.2"  font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+            <text x="104" y="125" fill="white" fill-opacity="0.2"  font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+            <text x="164" y="125" fill="white" fill-opacity="0.25" font-size="18" text-anchor="middle" font-family="sans-serif" font-weight="600">P</text>
+          </svg>
+          <div class="prop-type-badge">Parqueo Público</div>
+          <div class="prop-price-badge">Bs 400/mes</div>
+        </div>
+        <div class="prop-card-body">
+          <div class="prop-name">Parqueo Urbana</div>
+          <div class="prop-location">Subsuelo Torre Urbana</div>
+          <div class="prop-features">
+            <div class="prop-feat"><span class="prop-feat-num">60</span> espacios</div>
+            <div class="prop-feat"><span class="prop-feat-num">24/7</span> acceso</div>
+            <div class="prop-feat"><span class="prop-feat-num">2</span> subsuelos</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ALQUILERES -->
+  <section id="alquileres" class="rentals-section">
+    <div class="section-tag">Tarifas de alquiler</div>
+    <h2 class="section-title">Precios claros,<br>sin sorpresas</h2>
+    <div class="rentals-layout">
+      <div class="rentals-list">
+
+        <div class="rental-group">
+          <div class="rental-group-title">Departamentos — Torre Urbana</div>
+          <div class="rental-item">
+            <div>
+              <div class="rental-item-name">Estudio Urbano (42 m²)</div>
+              <div class="rental-item-detail">1 dorm · 1 baño · Pisos 2-5</div>
+            </div>
+            <div class="rental-item-price">Bs 1.800</div>
+          </div>
+          <div class="rental-item">
+            <div>
+              <div class="rental-item-name">Departamento Confort (78 m²)</div>
+              <div class="rental-item-detail">2 dorm · 2 baños · Pisos 3-10</div>
+            </div>
+            <div class="rental-item-price">Bs 2.800</div>
+          </div>
+          <div class="rental-item">
+            <div>
+              <div class="rental-item-name">Penthouse Premium (145 m²)</div>
+              <div class="rental-item-detail">3 dorm · 3 baños · Pisos 11-12</div>
+            </div>
+            <div class="rental-item-price">Bs 5.500</div>
+          </div>
+        </div>
+
+        <div class="rental-group">
+          <div class="rental-group-title">Casas — Conjunto Residencial Norte</div>
+          <div class="rental-item">
+            <div>
+              <div class="rental-item-name">Casa Jardín (110 m²)</div>
+              <div class="rental-item-detail">3 dorm · 2 baños · jardín privado</div>
+            </div>
+            <div class="rental-item-price">Bs 3.200</div>
+          </div>
+          <div class="rental-item">
+            <div>
+              <div class="rental-item-name">Casa Premium (180 m²)</div>
+              <div class="rental-item-detail">4 dorm · 3 baños · garage doble</div>
+            </div>
+            <div class="rental-item-price">Bs 4.800</div>
+          </div>
+        </div>
+
+        <div class="rental-group">
+          <div class="rental-group-title">Parqueo Público</div>
+          <div class="rental-item">
+            <div>
+              <div class="rental-item-name">Espacio mensual</div>
+              <div class="rental-item-detail">Acceso 24/7 · subsuelo</div>
+            </div>
+            <div class="rental-item-price">Bs 400</div>
+          </div>
+          <div class="rental-item">
+            <div>
+              <div class="rental-item-name">Tarifa por hora</div>
+              <div class="rental-item-detail">Visitantes y uso ocasional</div>
+            </div>
+            <div class="rental-item-price">Bs 5</div>
+          </div>
+          <div class="rental-item">
+            <div>
+              <div class="rental-item-name">Tarifa diaria</div>
+              <div class="rental-item-detail">Máximo 24 horas continuas</div>
+            </div>
+            <div class="rental-item-price">Bs 35</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="rentals-aside">
+        <div class="aside-card">
+          <div class="aside-card-title">¿Listo para dar el siguiente paso?</div>
+          <div class="aside-card-desc">Agende una visita sin compromiso. Nuestro equipo le mostrará las propiedades disponibles y resolverá todas sus dudas.</div>
+          <a href="#contacto" class="aside-card-cta">Agendar visita</a>
+        </div>
+        <div class="info-block">
+          <div class="info-block-title">Condiciones generales</div>
+          <div class="info-row"><div class="info-row-label">Garantía</div><div class="info-row-val">2 meses</div></div>
+          <div class="info-row"><div class="info-row-label">Contrato mínimo</div><div class="info-row-val">6 meses</div></div>
+          <div class="info-row"><div class="info-row-label">Servicios incluidos</div><div class="info-row-val">Agua, gas, portería</div></div>
+          <div class="info-row"><div class="info-row-label">Mascotas</div><div class="info-row-val">Consultar</div></div>
+          <div class="info-row"><div class="info-row-label">Disponibilidad</div><div class="info-row-val">Inmediata</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIFICIO -->
+  <section id="edificio" class="building-section">
+    <div class="section-tag">El edificio</div>
+    <h2 class="section-title">Torre Urbana —<br>12 pisos, 24 unidades</h2>
+    <p class="section-desc">Construido con estándares modernos de calidad, diseñado para la comodidad y seguridad de sus residentes en el corazón de Santa Cruz de la Sierra.</p>
+    <div class="building-layout">
+      <div>
+        <h3 class="building-subtitle">Amenidades del edificio</h3>
+        <div class="amenity-list">
+          <div class="amenity-item"><div class="amenity-dot"></div>Portería 24 horas</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Ascensor panorámico</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Área de lavandería</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Salón comunal</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Circuito CCTV</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Generador eléctrico</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Depósito por unidad</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Terraza verde</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Sala de negocios</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Acceso controlado</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Parqueo de bicicletas</div>
+          <div class="amenity-item"><div class="amenity-dot"></div>Buzón inteligente</div>
+        </div>
+      </div>
+      <div class="floor-plan">
+        <div class="floor-title">Distribución por pisos</div>
+        <div class="floor-row"><span class="floor-name">Pisos 11–12</span><span class="floor-type">Penthouse</span><span class="floor-detail">2 unid.</span></div>
+        <div class="floor-row"><span class="floor-name">Pisos 6–10</span><span class="floor-type">Confort 2 dorm</span><span class="floor-detail">10 unid.</span></div>
+        <div class="floor-row"><span class="floor-name">Pisos 3–5</span><span class="floor-type">Confort 2 dorm</span><span class="floor-detail">6 unid.</span></div>
+        <div class="floor-row"><span class="floor-name">Piso 2</span><span class="floor-type">Estudio</span><span class="floor-detail">6 unid.</span></div>
+        <div class="floor-row"><span class="floor-name">Piso 1</span><span class="floor-type">Lobby / Admin</span><span class="floor-detail">—</span></div>
+        <div class="floor-row"><span class="floor-name">Subsuelo 1–2</span><span class="floor-type">Parqueo</span><span class="floor-detail">60 esp.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARQUEO -->
+  <section id="parqueo" class="parking-section">
+    <div class="section-tag">Parqueo público</div>
+    <h2 class="section-title">Estacione con<br>total tranquilidad</h2>
+    <p class="section-desc">60 espacios disponibles en 2 subsuelos con acceso vehicular independiente, seguridad las 24 horas y tarifas accesibles.</p>
+    <div class="parking-layout">
+      <div>
+        <div class="parking-grid">
+          <div class="park-card">
+            <div class="park-card-title">Por hora</div>
+            <div class="park-card-price">Bs 5</div>
+            <div class="park-card-desc">Ideal para visitas cortas o trámites. Sin reserva previa, pago al salir.</div>
+          </div>
+          <div class="park-card">
+            <div class="park-card-title">Tarifa diaria</div>
+            <div class="park-card-price">Bs 35</div>
+            <div class="park-card-desc">Hasta 24 horas continuas. Perfecto para viajes o estadías temporales.</div>
+          </div>
+          <div class="park-card">
+            <div class="park-card-title">Mensual</div>
+            <div class="park-card-price">Bs 400</div>
+            <div class="park-card-desc">Espacio reservado con acceso ilimitado 24/7. Incluye control de acceso.</div>
+          </div>
+          <div class="park-card">
+            <div class="park-card-title">VIP / Cubierto</div>
+            <div class="park-card-price">Bs 550</div>
+            <div class="park-card-desc">Espacio techado en nivel preferencial con toma eléctrica para vehículos eléctricos.</div>
+          </div>
+        </div>
+        <div class="park-total">
+          <div class="park-total-label">Capacidad total del parqueo</div>
+          <div class="park-total-num">60 espacios disponibles</div>
+        </div>
+      </div>
+      <div class="parking-info">
+        <div class="park-info-item"><div class="park-info-label">Horario</div><div class="park-info-value">Abierto las 24 horas, los 7 días</div></div>
+        <div class="park-info-item"><div class="park-info-label">Acceso</div><div class="park-info-value">Av. Arce esq. Campos — entrada vehicular independiente</div></div>
+        <div class="park-info-item"><div class="park-info-label">Seguridad</div><div class="park-info-value">Cámaras CCTV + guardia nocturno + barrera automática</div></div>
+        <div class="park-info-item"><div class="park-info-label">Niveles</div><div class="park-info-value">2 subsuelos · 30 espacios por nivel</div></div>
+        <div class="park-info-item"><div class="park-info-label">Pago</div><div class="park-info-value">Efectivo · QR · Transferencia bancaria</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contact-section">
+    <div class="section-tag">Contáctenos</div>
+    <h2 class="section-title">Hablemos sobre<br>su próximo hogar</h2>
+    <div class="contact-layout">
+      <div class="contact-form">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Ej. Juan Pérez">
+          </div>
+          <div class="form-field">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" placeholder="Ej. 70000000">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="form-field">
+          <label for="interes">Me interesa</label>
+          <select id="interes">
+            <option value="">Seleccionar propiedad</option>
+            <option>Estudio Urbano (Bs 1.800/mes)</option>
+            <option>Departamento Confort (Bs 2.800/mes)</option>
+            <option>Penthouse Premium (Bs 5.500/mes)</option>
+            <option>Casa Jardín (Bs 3.200/mes)</option>
+            <option>Casa Premium (Bs 4.800/mes)</option>
+            <option>Parqueo mensual (Bs 400/mes)</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Cuéntenos qué necesita..."></textarea>
+        </div>
+        <button class="form-submit" onclick="enviarFormulario()">Enviar consulta</button>
+      </div>
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-item-label">Dirección</div>
+          <div class="contact-item-value">Av. Arce esq. Campos</div>
+          <div class="contact-item-sub">Santa Cruz de la Sierra, Bolivia</div>
+        </div>
+        <div class="contact-divider"></div>
+        <div class="contact-item">
+          <div class="contact-item-label">Teléfono</div>
+          <div class="contact-item-value">+591 2 291-0000</div>
+          <div class="contact-item-sub">Lunes a viernes, 8:00–18:00</div>
+        </div>
+        <div class="contact-divider"></div>
+        <div class="contact-item">
+          <div class="contact-item-label">WhatsApp</div>
+          <div class="contact-item-value">+591 70 000-000</div>
+          <div class="contact-item-sub">Consultas rápidas y agendamiento</div>
+        </div>
+        <div class="contact-divider"></div>
+        <div class="contact-item">
+          <div class="contact-item-label">Correo</div>
+          <div class="contact-item-value">info@urbana.com.bo</div>
+          <div class="contact-item-sub">Respuesta en menos de 24 horas</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">URBANA<span>.</span></div>
+        <div class="footer-tagline">Propiedades que inspiran</div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <div class="footer-col-title">Propiedades</div>
+          <a href="#propiedades">Departamentos</a>
+          <a href="#propiedades">Casas</a>
+          <a href="#parqueo">Parqueo</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Información</div>
+          <a href="#edificio">El edificio</a>
+          <a href="#alquileres">Tarifas</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Urbana Propiedades. Santa Cruz de la Sierra, Bolivia.</span>
+      <span>Todos los precios expresados en bolivianos (Bs)</span>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
